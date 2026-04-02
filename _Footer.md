@@ -24,7 +24,7 @@
 
  **4. Диаграммы**
  **🔄 Блок-схема игрового цикла**
-**<img width="812" height="500" alt="Диаграмма без названия" src="https://github.com/user-attachments/assets/76cdb203-fe4c-4c91-89c5-a143acaebaca" />**
+<img width="447" height="770" alt="image" src="https://github.com/user-attachments/assets/2bbf6ce5-5057-4db2-aba8-1d57d6e82ef9" />
 
  **5. Тестирование**
  **Тип: Ручное функциональное тестирование.**
